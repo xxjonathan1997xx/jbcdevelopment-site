@@ -2,6 +2,21 @@
 
 Use this checklist before deploying updates to `jbcdevelopment.dev`.
 
+## December 2026 Look on the Ship Log Homepage — December 10, 2026
+
+- Scope: restyle `home.css` (white hero instead of the navy gradient, ink
+  `#071422`, muted `#4a5b72`, Inter / Inter Tight / JetBrains Mono). Updated the
+  font links and `home.css?v=20261210f` on `index.html`, `privacy.html`,
+  `support.html` and `socialbar/index.html`, plus the `DESIGN.md` type and color
+  notes. Layout and copy unchanged (PR #6).
+- Approval: Jonathan asked to merge PR #6 on 2026-12-10.
+- Rollback point: `7459192` on `main`.
+- Validation: local HTTP returned 200 for all 17 local URLs on the four pages.
+  Checked at 1280, 800 and 375 px: fonts load, no horizontal overflow, no console
+  errors.
+- Not changed: navigation, contact links, SEO tags, sitemap, analytics. Pages on
+  `styles.css` (Downloads, Custom work, ClearCounter, ClearWaive) keep the old look.
+
 ## Northstar ERP Engineering Case Study — August 3, 2026
 
 - Scope: publish `/northstar-erp-case-study.html`, add it to a separate
