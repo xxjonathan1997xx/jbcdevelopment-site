@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ClearCounter ERP | Demonstration prototype</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/clearcounter-demo.css">
+  <script src="/clearcounter-demo.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <a class="wordmark" href="/clearcounter.html" aria-label="ClearCounter ERP">ClearCounter<span class="brand-dot" aria-hidden="true"></span> <small>ERP</small></a>
+    <nav class="views" aria-label="Demo views" data-copy-label="Demo views">
+      <a href="?view=counter#counter" data-view="counter" aria-current="page" data-copy>Counter</a>
+      <a href="?view=operations#operations" data-view="operations" data-copy>Operations</a>
+      <a href="?view=owner#owner" data-view="owner" data-copy>Owner</a>
+    </nav>
+    <div class="languages" role="group" aria-label="Language" data-copy-label="Language">
+      <button type="button" data-language-option="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-language-option="es" aria-label="Español" aria-pressed="false">ES</button>
+    </div>
+  </header>
+  <main class="app">
+    <div class="workspace">Sample Parts Co. <span data-copy>Fictional business</span></div>
+
+    <section id="counter" aria-labelledby="counter-title">
+      <h1 id="counter-title" data-copy>Parts counter</h1>
+      <p class="intro" data-copy>Look up a part and review the sample sale.</p>
+      <div class="split">
+        <article class="panel">
+          <header><h2 data-copy>Part search</h2><span class="tag" data-copy>Sample catalog</span></header>
+          <div class="panel-body">
+            <label for="part-search" data-copy>Search by part number or name</label>
+            <input id="part-search" type="search" value="" placeholder="Example: DEMO-ALT-01" data-copy-placeholder="Example: DEMO-ALT-01" autocomplete="off">
+            <ul class="results" aria-live="polite">
+              <li data-part><div><small>DEMO-ALT-01</small><strong data-copy>24 V alternator</strong><span class="muted">A-04 <span data-copy>· Shelf</span></span></div><span class="stock" data-copy>6 in stock</span></li>
+              <li data-part><div><small>DEMO-FLT-02</small><strong data-copy>Oil filter</strong><span class="muted">B-12 <span data-copy>· Shelf</span></span></div><span class="stock" data-copy>18 in stock</span></li>
+              <li data-part><div><small>DEMO-BLT-03</small><strong data-copy>Drive belt</strong><span class="muted">C-09 <span data-copy>· Shelf</span></span></div><span class="stock" data-copy>9 in stock</span></li>
+              <li id="empty-search" hidden data-copy>No sample parts match.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="panel sale">
+          <header><h2 data-copy>Current sale</h2><span class="tag" data-copy>Sample receipt</span></header>
+          <div class="panel-body">
+            <div class="buyer"><span data-copy>Customer</span><strong data-copy>Demo Fleet 01</strong></div>
+            <dl class="receipt">
+              <div><dt data-copy>1 × 24 V alternator</dt><dd>$180.00</dd></div>
+              <div><dt data-copy>2 × Oil filter</dt><dd>$44.00</dd></div>
+              <div><dt data-copy>Sample core charge</dt><dd>$25.00</dd></div>
+            </dl>
+            <div class="total"><span data-copy>Example total</span><strong>$249.00</strong></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="operations" aria-labelledby="operations-title" hidden>
+      <h1 id="operations-title" data-copy>Operations queue</h1>
+      <p class="intro" data-copy>Review an inventory exception and see the next action.</p>
+      <div class="split operations">
+        <article class="panel">
+          <header><h2 data-copy>Needs attention</h2><span class="tag" data-copy>3 sample tasks</span></header>
+          <div class="panel-body">
+            <details open><summary><span class="priority" data-copy>Receiving</span><strong data-copy>Count mismatch on receipt DEMO-014</strong></summary><p data-copy>Expected 12 oil filters. Counted 10. Confirm the delivery before posting the receipt.</p></details>
+            <details><summary><span class="priority" data-copy>Inventory</span><strong data-copy>Reorder 24 V alternators</strong></summary><p data-copy>6 are on hand. The sample reorder point is 8.</p></details>
+            <details><summary><span class="priority" data-copy>Transfer</span><strong data-copy>Confirm stock transfer DEMO-006</strong></summary><p data-copy>4 drive belts are awaiting confirmation at the sample destination.</p></details>
+          </div>
+        </article>
+        <article class="panel next">
+          <header><h2 data-copy>Receipt at a glance</h2><span class="tag">DEMO-014</span></header>
+          <div class="panel-body">
+            <p data-copy>Oil filter · DEMO-FLT-02</p>
+            <dl class="receipt">
+              <div><dt data-copy>Expected</dt><dd>12</dd></div>
+              <div><dt data-copy>Counted</dt><dd>10</dd></div>
+              <div><dt data-copy>Difference</dt><dd>−2</dd></div>
+            </dl>
+            <p class="reminder" data-copy>Next action: verify the carton count.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="owner" aria-labelledby="owner-title" hidden>
+      <h1 id="owner-title" data-copy>Owner overview</h1>
+      <p class="intro" data-copy>Sales, register status, and items that need a decision.</p>
+      <dl class="metrics">
+        <div><dt data-copy>Sales today</dt><dd>$1,248</dd><small data-copy>Sample sales</small></div>
+        <div><dt data-copy>Gross margin</dt><dd>28.4%</dd><small data-copy>Sample margin</small></div>
+        <div><dt data-copy>Register</dt><dd class="positive" data-copy>Open</dd><small data-copy>No variance</small></div>
+        <div><dt data-copy>Exceptions</dt><dd>2</dd><small data-copy>Need review</small></div>
+      </dl>
+      <article class="panel attention">
+        <header><h2 data-copy>Needs attention</h2><span class="tag" data-copy>2 sample items</span></header>
+        <div class="panel-body">
+          <details open><summary><span class="priority" data-copy>Approval</span><strong data-copy>Review sample purchase DEMO-021</strong></summary><p data-copy>Stock replenishment · $368.00</p></details>
+          <details><summary><span class="priority" data-copy>Receiving</span><strong data-copy>Check receipt DEMO-014</strong></summary><p data-copy>Two items are missing from the sample delivery.</p></details>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer><span data-copy>Demonstration prototype</span><span data-copy>Sample data</span><span data-copy>Accounting is a future phase</span></footer>
+</body>
+</html>

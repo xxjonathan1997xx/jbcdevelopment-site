@@ -942,6 +942,8 @@ const translations = {
 
 const attributeTranslations = {
   es: {
+    "ClearCounter ERP parts-counter demo with fictional inventory and a sample receipt": "Demostración del mostrador de ClearCounter ERP con inventario ficticio y un recibo de muestra",
+    "ClearCounter ERP mobile owner demo with sample sales and approvals": "Demostración móvil para el dueño en ClearCounter ERP con ventas y aprobaciones de muestra",
     "ClearCounter ERP counter screen with a part search and a sale in progress": "Pantalla de mostrador de ClearCounter ERP con una búsqueda de pieza y una venta en curso",
     "ClearCounter ERP owner view on a phone": "Vista del dueño de ClearCounter ERP en un teléfono",
     "Explore the ClearCounter ERP pilot and the Miami Marine Stadium AutoX test release, built by Jonathan Brito in Miami.": "Explora el piloto de ClearCounter ERP y la versión de prueba de Miami Marine Stadium AutoX, creados por Jonathan Brito en Miami.",
