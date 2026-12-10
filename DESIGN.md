@@ -42,8 +42,8 @@ Modern indie tech studio aesthetic. Deep dark navy hero transitioning into clean
 
 The homepage (`index.html`) uses its own stylesheet, `home.css`, instead of `styles.css`, which carries older, conflicting page rules.
 
-- Type: DM Sans for text, DM Mono for data (versions, dates, status, list headers). Display letter-spacing no tighter than -0.03em.
-- Color: light page (`oklch(0.985 0.004 262)`), ink `oklch(0.21 0.035 262)`, accent #0b5fff used for actions only, brand navy #05101d for the one dark section ("How releases work").
+- Type (December 2026 look, replaces DM Sans / DM Mono on the pages that use `home.css`): Inter for text, Inter Tight 700 for headings and the wordmark, JetBrains Mono for data (versions, dates, status, list headers, captions). Display letter-spacing no tighter than -0.03em. The business cards use the same three fonts.
+- Color (December 2026): white page, ink #071422, muted #4a5b72, rules #e1e9f3 / #c4d4e8, tint #f6f9fe, accent #0b5fff for actions only. The hero is white (the navy radial gradient is gone); ink #071422 is used for the one dark section (Miami Marine Stadium AutoX).
 - **What's live ledger**: the hero's product list, newest first, with the month it went on the site and a status (shipped green, pilot amber, beta blue). Update it when a product ships or retires.
 - **Does / doesn't lists**: every product section states what it does and what it doesn't (or not yet), taken from that product's own page. Never list a claim the product page doesn't support.
 - Motion: ledger rows slide in on load using transform only, never opacity, so content is visible even if animations are paused. Everything is disabled under `prefers-reduced-motion`.
