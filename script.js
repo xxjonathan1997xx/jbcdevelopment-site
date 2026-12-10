@@ -51,6 +51,7 @@ const LAB_CONSOLE_PHRASES = {
 let currentLanguage = "en";
 let labConsoleIndex = 0;
 let labConsoleTimer;
+const originalPageTitle = document.title;
 const originalTextNodes = [];
 const originalAttributeValues = [];
 
@@ -598,7 +599,6 @@ const translations = {
     "Signed downloads": "Descargas firmadas",
     "Signed macOS download": "Descarga macOS firmada",
     "Six ready-to-use background textures for apps, games, and prototypes.": "Seis texturas de fondo listas para usar en apps, juegos y prototipos.",
-    "Skip to content": "Saltar al contenido",
     "Small service teams often track inquiries, quotes, accepted work, tasks, and invoice follow-up across disconnected screens and spreadsheets. The pilot explored whether those records could explain what needs attention, why it matters, and who owns the next action— without granting automation unsafe authority.": "Los equipos pequenos de servicios suelen seguir consultas, cotizaciones, trabajo aceptado, tareas y facturas en pantallas y hojas de calculo desconectadas. El piloto exploro si esos registros podian explicar que requiere atencion, por que importa y quien es responsable de la siguiente accion, sin dar autoridad insegura a la automatizacion.",
     "SocialBar": "SocialBar",
     "SocialBar stages posts. It does not auto-post.": "SocialBar prepara publicaciones. No publica automáticamente.",
@@ -725,7 +725,16 @@ const translations = {
     "Verify coverage on your behalf": "Verificar la cobertura por ti",
     "Handle billing, document scanning or email parsing yet": "Manejar facturación, escaneo de documentos ni lectura de correos, todavía",
     "Request beta access": "Pedir acceso a la beta",
-    "CounterOps runs a parts counter, in English and Spanish.": "CounterOps maneja un mostrador de piezas, en inglés y en español.",
+    "Parts-counter software. A Miami autocross.": "Software para mostradores. Un autocross en Miami.",
+    "I'm Jonathan Brito. I build custom software in Miami. Explore a bilingual parts-counter pilot and a free autocross game set on Virginia Key.": "Soy Jonathan Brito. Desarrollo software a medida en Miami. Explora un piloto bilingüe para mostradores de piezas y un juego gratuito de autocross ambientado en Virginia Key.",
+    "Dec 2026": "dic 2026",
+    "v0.2 test release": "v0.2 de prueba",
+    "Free standalone Windows game": "Juego independiente gratuito para Windows",
+    "Race the clock through a cone course on the waterfront. The free v0.2 test release is available for Windows, with a separate BeamNG.drive map.": "Corre contra el reloj en un circuito de conos junto al agua. La versión de prueba gratuita v0.2 está disponible para Windows, con un mapa aparte para BeamNG.drive.",
+    "Demonstration prototype · Sample data · Accounting is a future phase": "Prototipo de demostración · Datos de muestra · La contabilidad es una fase futura",
+    "ClearCounter ERP | Parts Sales, Inventory & Owner View": "ClearCounter ERP | Ventas de piezas, inventario y vista del dueño",
+    "Skip to content": "Saltar al contenido",
+    "ClearCounter ERP runs a parts counter, in English and Spanish.": "ClearCounter ERP maneja un mostrador de piezas, en inglés y en español.",
     "Built for independent parts distributors: search by part number or barcode, sell from one screen, work the exceptions queue, and give the owner a private view of sales and approvals on any phone.": "Hecho para distribuidores independientes de piezas: busca por número de parte o código de barras, vende desde una pantalla, atiende la cola de excepciones y dale al dueño una vista privada de ventas y aprobaciones en cualquier teléfono.",
     "Bilingual EN/ES": "Bilingüe EN/ES",
     "Desktop and phone": "Computadora y teléfono",
@@ -737,7 +746,7 @@ const translations = {
     "Run production accounting": "Contabilidad de producción",
     "Process payments": "Procesar pagos",
     "Run on live data: the pilot uses realistic sample data until migration is signed off": "Usar datos reales: el piloto usa datos de muestra hasta que se apruebe la migración",
-    "See how CounterOps works": "Ver cómo funciona CounterOps",
+    "See how ClearCounter ERP works": "Ver cómo funciona ClearCounter ERP",
     "Also free: a Miami Marine Stadium autocross track for Assetto Corsa.": "También gratis: una pista de autocross del Miami Marine Stadium para Assetto Corsa.",
     "Fan-made, version 0.1. Drag the zip onto Content Manager to install.": "Hecha por un fan, versión 0.1. Arrastra el zip a Content Manager para instalarla.",
     "How releases work here.": "Cómo se publica cada versión.",
@@ -759,15 +768,13 @@ const translations = {
     "Focused web apps, dashboards and API integrations for small-business workflows.": "Apps web enfocadas, paneles e integraciones de API para el trabajo diario de pequeños negocios.",
     "Who you talk to": "Con quién hablas",
     "Me, Jonathan. No account managers.": "Conmigo, Jonathan. Sin intermediarios.",
-    "Jonathan Brito builds Mac apps, iPhone apps and small-business software in Miami. SocialBar, ClearWaive and CounterOps, each listed with what it does and what it doesn't.": "Jonathan Brito construye apps para Mac, apps para iPhone y software para pequeños negocios en Miami. SocialBar, ClearWaive y CounterOps, cada uno con lo que hace y lo que no hace.",
     "JBC Development | Software from a one-person shop in Miami": "JBC Development | Software de un taller de una sola persona en Miami",
-    "SocialBar, ClearWaive and CounterOps by Jonathan Brito in Miami, each listed with what it does and what it doesn't.": "SocialBar, ClearWaive y CounterOps de Jonathan Brito en Miami, cada uno con lo que hace y lo que no hace.",
     "Primary": "Principal",
     "Language": "Idioma",
     "SocialBar's menu bar strip with unread badges for 11 platforms above a shared caption editor": "La barra de SocialBar con avisos de 11 redes sobre el editor de texto compartido",
     "ClearWaive dashboard showing $18,400 clear to pay and the latest vendor checks": "Panel de ClearWaive con $18,400 listos para pagar y las últimas revisiones de proveedores",
-    "CounterOps counter screen with a part search and a sale in progress": "Pantalla de mostrador de CounterOps con una búsqueda de pieza y una venta en curso",
-    "CounterOps owner view on a phone": "Vista del dueño de CounterOps en un teléfono",
+    "ClearCounter ERP counter screen with a part search and a sale in progress": "Pantalla de mostrador de ClearCounter ERP con una búsqueda de pieza y una venta en curso",
+    "ClearCounter ERP owner view on a phone": "Vista del dueño de ClearCounter ERP en un teléfono",
     "Footer": "Pie de página",
     "Free downloads": "Descargas gratuitas",
     "Problems or feedback?": "Problemas o comentarios?",
@@ -934,6 +941,17 @@ const translations = {
 
 const attributeTranslations = {
   es: {
+    "ClearCounter ERP counter screen with a part search and a sale in progress": "Pantalla de mostrador de ClearCounter ERP con una búsqueda de pieza y una venta en curso",
+    "ClearCounter ERP owner view on a phone": "Vista del dueño de ClearCounter ERP en un teléfono",
+    "Explore the ClearCounter ERP pilot and the Miami Marine Stadium AutoX test release, built by Jonathan Brito in Miami.": "Explora el piloto de ClearCounter ERP y la versión de prueba de Miami Marine Stadium AutoX, creados por Jonathan Brito en Miami.",
+    "ClearCounter ERP and Miami Marine Stadium AutoX by Jonathan Brito in Miami.": "ClearCounter ERP y Miami Marine Stadium AutoX de Jonathan Brito en Miami.",
+    "ClearCounter ERP pilot for independent parts distributors, with bilingual counter sales, barcode inventory and a private owner view using sample data.": "Piloto de ClearCounter ERP para distribuidores independientes de piezas, con ventas bilingües, inventario por código de barras y una vista privada del dueño con datos de muestra.",
+    "ClearCounter ERP | Parts Sales, Inventory & Owner View": "ClearCounter ERP | Ventas de piezas, inventario y vista del dueño",
+    "An orange sports car at the waterfront start line of Miami Marine Stadium AutoX": "Un auto deportivo naranja en la línea de salida junto al agua de Miami Marine Stadium AutoX",
+    "ClearCounter ERP counter workspace with part search, inventory and an active sale": "Mostrador de ClearCounter ERP con búsqueda de piezas, inventario y una venta activa",
+    "ClearCounter ERP operations queue with a selected exception": "Cola de operaciones de ClearCounter ERP con una excepción seleccionada",
+    "ClearCounter ERP owner dashboard on desktop": "Panel del dueño de ClearCounter ERP en computadora",
+    "ClearCounter ERP owner dashboard on a phone": "Panel del dueño de ClearCounter ERP en un teléfono",
     "JBC Software Development LLC home": "Inicio de JBC Software Development LLC",
     "Primary navigation": "Navegacion principal",
     "Language selector": "Selector de idioma",
@@ -1167,6 +1185,7 @@ function collectOriginalAttributeValues() {
 function setLanguage(language, options = {}) {
   currentLanguage = normalizeLanguage(language);
   document.documentElement.lang = currentLanguage;
+  document.title = getAttributeTranslation(originalPageTitle);
 
   originalTextNodes.forEach(({ key, leading, node, trailing }) => {
     node.nodeValue = `${leading}${getTranslation(key)}${trailing}`;

@@ -6,7 +6,7 @@
     <title>JBC Development | Software from a one-person shop in Miami</title>
     <meta
       name="description"
-      content="Jonathan Brito builds Mac apps, iPhone apps and small-business software in Miami. SocialBar, ClearWaive and CounterOps, each listed with what it does and what it doesn't."
+      content="Explore the ClearCounter ERP pilot and the Miami Marine Stadium AutoX test release, built by Jonathan Brito in Miami."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://jbcdevelopment.dev/" />
@@ -15,7 +15,7 @@
     <meta property="og:title" content="JBC Development | Software from a one-person shop in Miami" />
     <meta
       property="og:description"
-      content="SocialBar, ClearWaive and CounterOps by Jonathan Brito in Miami, each listed with what it does and what it doesn't."
+      content="ClearCounter ERP and Miami Marine Stadium AutoX by Jonathan Brito in Miami."
     />
     <meta property="og:image" content="https://jbcdevelopment.dev/assets/og-share.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -33,10 +33,10 @@
       href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/home.css?v=20261117b" />
-    <script src="/script.js?v=20261117b" defer></script>
+    <link rel="stylesheet" href="/home.css?v=20261210" />
+    <script src="/script.js?v=20261210" defer></script>
   </head>
-  <body>
+  <body class="home-page">
     <a class="skip" href="#main">Skip to content</a>
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
       <symbol id="i-does" viewBox="0 0 18 18"><circle cx="9" cy="9" r="8" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M5.2 9.3l2.5 2.4 5-5.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></symbol>
@@ -67,11 +67,9 @@
       <section class="hero">
         <div class="wrap">
           <div>
-            <h1>Software from a one-person shop in Miami.</h1>
+            <h1>Parts-counter software. A Miami autocross.</h1>
             <p class="lede">
-              I'm Jonathan Brito. Under JBC Software Development LLC I build Mac apps, iPhone apps and
-              software for small businesses. Everything below exists and you can try it, and each one is
-              listed with what it does and what it doesn't.
+              I'm Jonathan Brito. I build custom software in Miami. Explore a bilingual parts-counter pilot and a free autocross game set on Virginia Key.
             </p>
             <div class="actions">
               <a class="btn btn-solid" href="/custom-work.html">Hire me for a project</a>
@@ -79,124 +77,47 @@
             </div>
           </div>
 
+          <div class="hero-visuals">
+            <figure class="hero-demo">
+              <div class="shot"><img src="/assets/counterops-counter.png" width="1280" height="720" alt="ClearCounter ERP counter screen with a part search and a sale in progress" /></div>
+              <div class="shot phone"><img src="/assets/counterops-owner-mobile.png" width="390" height="844" alt="ClearCounter ERP owner view on a phone" /></div>
+              <figcaption>Demonstration prototype · Sample data · Accounting is a future phase</figcaption>
+            </figure>
+            <a class="hero-track" href="/downloads.html#miami-marine-autox">
+              <img src="/assets/miami-autox-unreal.jpg" width="1280" height="720" alt="An orange sports car at the waterfront start line of Miami Marine Stadium AutoX" />
+              <strong>Miami Marine Stadium AutoX</strong>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="live">
+        <div class="wrap">
           <div class="ledger" id="products">
             <div class="ledger-head">
               <h2>What's live</h2>
-              <span class="mono">on the site since</span>
             </div>
             <ol style="list-style: none; margin: 0; padding: 0">
-              <li><a class="row" href="/downloads.html">
-                <time class="mono" datetime="2026-11">Nov 2026</time>
+              <li><a class="row" href="/downloads.html#miami-marine-autox">
+                <time class="mono" datetime="2026-12">Dec 2026</time>
                 <strong>Miami Marine Stadium AutoX</strong>
-                <span class="status mono s-shipped">v0.1 test</span>
-                <span class="what">Free Assetto Corsa track</span>
+                <span class="status mono s-shipped">v0.2 test release</span>
+                <span class="what">Free standalone Windows game</span>
               </a></li>
-              <li><a class="row" href="/counterops.html">
+              <li><a class="row" href="/clearcounter.html">
                 <time class="mono" datetime="2026-08">Aug 2026</time>
-                <strong>CounterOps</strong>
+                <strong>ClearCounter ERP</strong>
                 <span class="status mono s-pilot">Active pilot</span>
                 <span class="what">Parts counter, inventory and owner view</span>
-              </a></li>
-              <li><a class="row" href="/socialbar/">
-                <time class="mono" datetime="2026-08">Aug 2026</time>
-                <strong>SocialBar</strong>
-                <span class="status mono s-shipped">v0.1.0</span>
-                <span class="what">Mac menu bar app for 6 social platforms</span>
-              </a></li>
-              <li><a class="row" href="/clearwaive.html">
-                <time class="mono" datetime="2026-07">Jul 2026</time>
-                <strong>ClearWaive</strong>
-                <span class="status mono s-beta">Private beta</span>
-                <span class="what">COI and lien waiver tracking for contractors</span>
               </a></li>
             </ol>
           </div>
         </div>
       </section>
 
-      <section class="product p-socialbar" aria-labelledby="sb">
-        <div class="wrap">
-          <h2 id="sb">SocialBar puts your social platforms in your Mac's menu bar.</h2>
-          <p class="body">
-            Unread counts for Instagram, Threads, TikTok, X, LinkedIn and YouTube Studio, one click away.
-            Write one caption and open every upload flow side by side. Version 0.2.0, not released yet, adds
-            five more platforms and makes every feature free.
-          </p>
-          <div class="facts mono">
-            <span>v0.1.0</span><span>macOS 14+</span><span>Signed and notarized</span><span>Free for 2 platforms</span>
-          </div>
-          <div class="lists">
-            <div>
-              <h3>DOES</h3>
-              <ul>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Shows unread counts for 6 platforms in the menu bar</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>One shared caption to paste into every upload flow</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Opens every upload flow side by side with one hotkey</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Keeps a separate session for each account</span></li>
-              </ul>
-            </div>
-            <div>
-              <h3>DOESN'T</h3>
-              <ul>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Auto-post, schedule or upload for you, on purpose</span></li>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Fill in forms on the platforms</span></li>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Need an account</span></li>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Send analytics or telemetry from the app</span></li>
-              </ul>
-            </div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-solid" href="/socialbar/">Download SocialBar</a>
-          </div>
-          <figure class="shot" style="margin: 40px 0 0">
-            <img src="/socialbar/screenshots/socialbar-v2-showcase.jpg" width="1376" height="768" alt="Preview of SocialBar 0.2.0: the menu bar strip with unread badges for 11 platforms above a shared caption editor" loading="lazy" />
-            <figcaption>Preview of SocialBar 0.2.0, not released yet. Version 0.1.0 shows 6 platforms.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="product p-clearwaive" aria-labelledby="cw">
-        <div class="wrap">
-          <a class="video shot" href="/assets/clearwaive/clearwaive-demo.mp4">
-            <img src="/assets/clearwaive/clearwaive-demo-poster.jpg" width="1920" height="1080" alt="ClearWaive dashboard showing $18,400 clear to pay and the latest vendor checks" loading="lazy" />
-            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" /></svg>Watch the demo</span>
-          </a>
-          <div>
-            <h2 id="cw">ClearWaive holds any payment that isn't backed by current paperwork.</h2>
-            <p class="body">
-              For small general contractors. It tracks each subcontractor's certificate of insurance, lien
-              waivers and expiry dates, and keeps non-compliant subs out of the check run.
-            </p>
-            <div class="facts mono"><span>Private beta</span><span>Free during beta</span><span>Web</span></div>
-            <div class="lists">
-              <div>
-                <h3>DOES</h3>
-                <ul>
-                  <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Tracks COIs and lien waivers per vendor, per pay app</span></li>
-                  <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Flags certificates before they lapse</span></li>
-                  <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Holds non-compliant subs from the check run automatically</span></li>
-                  <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Exports the payment-hold list as CSV</span></li>
-                </ul>
-              </div>
-              <div>
-                <h3>DOESN'T</h3>
-                <ul>
-                  <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Give insurance or legal advice</span></li>
-                  <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Verify coverage on your behalf</span></li>
-                  <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Handle billing, document scanning or email parsing yet</span></li>
-                </ul>
-              </div>
-            </div>
-            <div class="actions">
-              <a class="btn btn-solid" href="/clearwaive.html">Request beta access</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="product p-counterops" aria-labelledby="co">
-        <div class="wrap">
-          <h2 id="co">CounterOps runs a parts counter, in English and Spanish.</h2>
+      <section class="product" aria-labelledby="co">
+        <div class="wrap animate-on-scroll">
+          <h2 id="co">ClearCounter ERP runs a parts counter, in English and Spanish.</h2>
           <p class="body">
             Built for independent parts distributors: search by part number or barcode, sell from one screen,
             work the exceptions queue, and give the owner a private view of sales and approvals on any phone.
@@ -221,36 +142,19 @@
               </ul>
             </div>
           </div>
-          <div class="pair">
-            <div class="shot"><img src="/assets/counterops-counter.png" width="1280" height="720" alt="CounterOps counter screen with a part search and a sale in progress" loading="lazy" /></div>
-            <div class="shot phone"><img src="/assets/counterops-owner-mobile.png" width="390" height="844" alt="CounterOps owner view on a phone" loading="lazy" /></div>
-          </div>
           <div class="actions">
-            <a class="btn btn-line" href="/counterops.html">See how CounterOps works</a>
+            <a class="btn btn-solid" href="/clearcounter.html">See how ClearCounter ERP works</a>
           </div>
         </div>
       </section>
 
       <section class="extra" aria-labelledby="dl">
-        <div class="wrap">
-          <img src="/assets/downloads/miami-marine-autox.jpg" width="1280" height="720" alt="" loading="lazy" />
+        <div class="wrap animate-on-scroll">
           <div>
-            <h2 id="dl">Also free: a Miami Marine Stadium autocross track for Assetto Corsa.</h2>
-            <p>Fan-made, version 0.1. Drag the zip onto Content Manager to install.</p>
+            <h2 id="dl">Miami Marine Stadium AutoX</h2>
+            <p>Race the clock through a cone course on the waterfront. The free v0.2 test release is available for Windows, with a separate BeamNG.drive map.</p>
+            <div class="actions"><a class="btn btn-solid" href="/downloads.html#miami-marine-autox">Downloads</a></div>
           </div>
-          <a class="btn btn-line" href="/downloads.html">Downloads</a>
-        </div>
-      </section>
-
-      <section class="ship" aria-labelledby="hs">
-        <div class="wrap">
-          <h2 id="hs">How releases work here.</h2>
-          <dl>
-            <div><dt>Signed and notarized</dt><dd>Mac downloads are signed with an Apple Developer ID and notarized by Apple.</dd></div>
-            <div><dt>Checksums published</dt><dd>Each Mac download ships with its SHA-256 so you can check the file you got.</dd></div>
-            <div><dt>Your data stays put</dt><dd>SocialBar keeps everything on your Mac: no analytics, no telemetry, no account.</dd></div>
-            <div><dt>Support is me</dt><dd>Email reaches Jonathan directly. No ticket bot, no outsourced queue.</dd></div>
-          </dl>
         </div>
       </section>
 

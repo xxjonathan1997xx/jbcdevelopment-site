@@ -221,6 +221,17 @@ html[lang="es"] .counterops-page .locale-en {
   .counterops-cta { grid-template-columns: 1fr; }
 }
 
+@media (max-width: 640px) {
+  .counterops-page .site-header .nav { flex-wrap: wrap; }
+  .counterops-page .nav-links.is-open {
+    display: flex;
+    flex: 0 0 100%;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    padding-top: 12px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .counterops-page *, .counterops-page *::before, .counterops-page *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
