@@ -96,7 +96,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   text-decoration: none; line-height: 1.2;
 }
 .hero-track img { width: 128px; border-radius: 7px; }
-.hero-track small { display: block; margin-top: 4px; color: #cbdcf0; }
 .hero-track:hover { background: #1b3e6f; text-decoration: underline; }
 .hero-track:focus-visible { outline-color: #adcfff; }
 .live { background: var(--tint); padding: clamp(26px, 5vw, 56px) 0; }
