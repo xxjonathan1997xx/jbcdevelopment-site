@@ -44,8 +44,8 @@ if (document.readyState === "loading") {
 const LANGUAGE_STORAGE_KEY = "jbcdevelopment-language";
 const SUPPORTED_LANGUAGES = new Set(["en", "es"]);
 const LAB_CONSOLE_PHRASES = {
-  en: ["SocialBar", "ClearWaive"],
-  es: ["SocialBar", "ClearWaive"],
+  en: ["ClearCounter ERP", "Miami Marine Stadium AutoX"],
+  es: ["ClearCounter ERP", "Miami Marine Stadium AutoX"],
 };
 
 let currentLanguage = "en";
@@ -761,10 +761,10 @@ const translations = {
     "I take on a few custom projects at a time.": "Acepto pocos proyectos a la medida a la vez.",
     "When the goal is clear, I build it end to end with milestones you can check, and I tell you up front what's in scope and what isn't. Email what you want built, your deadline and your budget.": "Cuando el objetivo está claro, lo construyo de principio a fin con entregas que puedes revisar, y te digo desde el inicio qué incluye y qué no. Escríbeme qué quieres construir, tu fecha límite y tu presupuesto.",
     "Email a project brief": "Envíame tu proyecto",
-    "iPhone and iPad": "iPhone y iPad",
-    "Swift and SwiftUI apps built for App Store release.": "Apps en Swift y SwiftUI listas para el App Store.",
-    "Mac utilities": "Utilidades para Mac",
-    "Menu bar tools and native utilities, shipped as signed, notarized installers.": "Herramientas de barra de menú y utilidades nativas, con instaladores firmados y notarizados.",
+    "Service-business websites": "Sitios web para negocios de servicios",
+    "Quote request to paid invoice, for owner-operated shops in South Florida. About one week per build.": "De la solicitud de cotización a la factura pagada, para negocios atendidos por sus dueños en el sur de Florida. Más o menos una semana por sitio.",
+    "Counter and inventory": "Mostrador e inventario",
+    "Parts sales, stock and an owner view, like ClearCounter ERP.": "Venta de repuestos, inventario y una vista para el dueño, como ClearCounter ERP.",
     "Business web tools": "Herramientas web para negocios",
     "Focused web apps, dashboards and API integrations for small-business workflows.": "Apps web enfocadas, paneles e integraciones de API para el trabajo diario de pequeños negocios.",
     "Who you talk to": "Con quién hablas",

@@ -15,6 +15,14 @@ Use this checklist before deploying updates to `jbcdevelopment.dev`.
 - Validation: 27/27 local URLs return 200. Checked at 1280 and 375 px with the
   browser in dark mode: white pages, Inter Tight loaded, no horizontal overflow,
   no console errors, phone menu opens, desktop dropdown readable.
+- Content (same PR): no iOS or Mac work is offered anymore. Custom work now
+  pitches websites for South Florida service businesses, counter and inventory
+  software, and web tools. The homepage hire list matches (EN + ES). The
+  "Live Apps & Products" menu lists ClearCounter ERP and Miami Marine Stadium
+  AutoX instead of SocialBar and ClearWaive (paused). ClearWaive is out of the
+  sitemap. The SocialBar and ClearWaive pages still exist by direct URL, unlinked.
+  The SocialBar page stays up so existing buyers can still reach the download
+  and its update feed. Privacy keeps its note about analytics on that page.
 - Known issue, not fixed here: ClearWaive's section styles were removed from
   `styles.css` earlier, so everything below its hero renders unstyled (also on
   the live site).
