@@ -2,6 +2,24 @@
 
 Use this checklist before deploying updates to `jbcdevelopment.dev`.
 
+## JBC Dispatch Page — December 10, 2026
+
+- Scope: new `dispatch.html` on `home.css` (homepage header and footer), with the
+  copy, Spanish strings and sitemap entry from the Dispatch session's branch
+  `feat/dispatch-landing-page` (e60e4f4). That branch was built from a stale
+  checkout and is not merged. "Dispatch" is linked in every page's nav and in the
+  footers that list Custom work.
+- Left out: the "Book a call" Calendly link (`calendly.com/jbcsdevs/30min`). It
+  appears nowhere else on the site, so it is unconfirmed.
+- Also: on the `styles.css` pages the menu button now takes over below 1024px
+  (the links wrapped onto two or three lines below about 1000px).
+- Before merging: the Dispatch report says the dispatch agreement still needs a
+  transportation attorney's review. The page publishes the 7% fee and "No
+  long-term contract".
+- Validation: 30/30 local URLs return 200. Checked at 1280, 1024, 900, 760 and
+  375 px: no horizontal overflow, Spanish complete on the page, menu opens, no
+  console errors.
+
 ## December 2026 Look on the styles.css Pages — December 10, 2026
 
 - Scope: new `look-2026.css`, loaded last on `downloads.html`, `custom-work.html`,

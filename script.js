@@ -769,6 +769,37 @@ const translations = {
     "Focused web apps, dashboards and API integrations for small-business workflows.": "Apps web enfocadas, paneles e integraciones de API para el trabajo diario de pequeños negocios.",
     "Who you talk to": "Con quién hablas",
     "Me, Jonathan. No account managers.": "Conmigo, Jonathan. Sin intermediarios.",
+    // dispatch.html
+    "Dispatch": "Despacho",
+    "Load booking for 1 to 5 truck fleets.": "Reserva de cargas para flotas de 1 a 5 camiones.",
+    "You set the limits.": "Tú pones los límites.",
+    "JBC Dispatch finds and negotiates freight for small carriers. We book only loads that meet the minimum rate per mile, deadhead, and equipment you set. Brokers pay you directly. Our fee is 7% of linehaul on the loads we book.": "JBC Dispatch busca y negocia cargas para transportistas pequeños. Solo reservamos cargas que cumplen la tarifa mínima por milla, las millas vacías (deadhead) y el equipo que tú defines. Los brokers te pagan directamente. Nuestra tarifa es el 7% del linehaul en las cargas que reservamos.",
+    "Ask about a spot": "Pregunta por un cupo",
+    "How it works": "Cómo funciona",
+    "Dispatch agent for motor carriers. Not a freight broker.": "Agente de despacho para transportistas. No somos broker de carga.",
+    "7% of linehaul": "7% del linehaul",
+    "Brokers pay you directly": "Los brokers te pagan directo",
+    "No long-term contract": "Sin contrato a largo plazo",
+    "You can refuse any load": "Puedes rechazar cualquier carga",
+    "How a load gets booked.": "Cómo se reserva una carga.",
+    "The same four steps for every load, with your limits in writing before the first one.": "Los mismos cuatro pasos para cada carga, con tus límites por escrito antes de la primera.",
+    "Set your limits": "Define tus límites",
+    "You send your MC number, equipment, home base, and minimum rate per mile. You sign a dispatch agreement that puts those limits in writing.": "Nos envías tu número MC, equipo, base y tarifa mínima por milla. Firmas un acuerdo de despacho que pone esos límites por escrito.",
+    "We screen the load": "Revisamos la carga",
+    "Deadhead counts in the rate per mile. We skip brokers using free email addresses and rates far above market, two common double-brokering signs.": "Las millas vacías cuentan en la tarifa por milla. Descartamos brokers con correos gratuitos y tarifas muy por encima del mercado, dos señales comunes de double brokering.",
+    "We negotiate as your dispatch": "Negociamos como tu despacho",
+    "We introduce ourselves to the broker as dispatch for your company and MC number. We ask above the posted rate and never go below your minimum.": "Nos presentamos ante el broker como despacho de tu empresa y tu número MC. Pedimos más que la tarifa publicada y nunca bajamos de tu mínimo.",
+    "Paperwork after delivery": "Papeleo después de la entrega",
+    "We put together the rate confirmation, signed BOL, and your invoice. The broker pays you or your factoring company. We bill our fee separately.": "Preparamos la confirmación de tarifa, el BOL firmado y tu factura. El broker te paga a ti o a tu compañía de factoring. Nuestra tarifa la facturamos aparte.",
+    "What we do, and what we don't.": "Lo que hacemos y lo que no.",
+    "The fee is 7% of the linehaul rate on loads we book, billed to you after delivery. On a $2,000 load, that's $140. Loads you book yourself cost nothing.": "La tarifa es el 7% del linehaul en las cargas que reservamos, facturada después de la entrega. En una carga de $2,000, son $140. Las cargas que reservas tú mismo no cuestan nada.",
+    "We are your dispatch agent, not a broker. We never hold loads in our name or collect freight payments.": "Somos tu agente de despacho, no un broker. Nunca tomamos cargas a nuestro nombre ni cobramos pagos de flete.",
+    "Our name and bank details never appear on your rate confirmations or invoices.": "Nuestro nombre y datos bancarios nunca aparecen en tus confirmaciones de tarifa ni en tus facturas.",
+    "Your authority, insurance, drivers, and safety stay yours.": "Tu autoridad, seguro, choferes y seguridad siguen siendo tuyos.",
+    "We don't promise a set number of loads or a set rate. The market decides both.": "No prometemos un número fijo de cargas ni una tarifa fija. El mercado decide ambas.",
+    "For carriers with 1 to 5 trucks, active MC authority, and your own insurance.": "Para transportistas con 1 a 5 camiones, autoridad MC activa y seguro propio.",
+    "Want us to dispatch your trucks?": "¿Quieres que despachemos tus camiones?",
+    "Online sign-up isn't open yet. Email your company name, MC number, trucks, equipment, home base, and minimum rate per mile, and you'll get a direct reply.": "El registro en línea aún no está abierto. Envía por correo el nombre de tu empresa, número MC, camiones, equipo, base y tarifa mínima por milla, y recibirás una respuesta directa.",
     "JBC Development | Software from a one-person shop in Miami": "JBC Development | Software de un taller de una sola persona en Miami",
     "Primary": "Principal",
     "Language": "Idioma",
@@ -942,6 +973,7 @@ const translations = {
 
 const attributeTranslations = {
   es: {
+    "Terms at a glance": "Condiciones de un vistazo",
     "ClearCounter ERP parts-counter demo with fictional inventory and a sample receipt": "Demostración del mostrador de ClearCounter ERP con inventario ficticio y un recibo de muestra",
     "ClearCounter ERP mobile owner demo with sample sales and approvals": "Demostración móvil para el dueño en ClearCounter ERP con ventas y aprobaciones de muestra",
     "ClearCounter ERP counter screen with a part search and a sale in progress": "Pantalla de mostrador de ClearCounter ERP con una búsqueda de pieza y una venta en curso",
@@ -1022,7 +1054,7 @@ if (navToggle && navLinks) {
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 900) closeNavigation();
+    if (getComputedStyle(navToggle).display === "none") closeNavigation();
   });
 }
 
