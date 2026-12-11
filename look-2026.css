@@ -1,0 +1,212 @@
+/* December 2026 look for the pages still built on styles.css:
+   Downloads, Custom work, ClearCounter and ClearWaive.
+   Load it last (after styles.css and counterops.css). It re-points the old token
+   sets to the home.css palette and type and flattens gradient washes and
+   gradient text. Layouts are untouched. These pages carry data-theme="light"
+   on <html>, which switches off the old prefers-color-scheme dark rules. */
+
+:root,
+body,
+body.dark-studio,
+body.theme-editorial,
+.counterops-page {
+  color-scheme: light;
+
+  /* "Miami Night" token set */
+  --bg-dark: #ffffff;
+  --bg-space: #f6f9fe;
+  --surface-glass: #ffffff;
+  --surface-glass-hover: #f6f9fe;
+  --surface-card: #ffffff;
+  --surface-input: #f6f9fe;
+  --border-glass: #e1e9f3;
+  --border-hover: #c4d4e8;
+  --border-active: #0b5fff;
+  --text-primary: #071422;
+  --text-secondary: #33445a;
+  --text-muted: #4a5b72;
+  --accent-blue: #0b5fff;
+  --accent-teal: #0b5fff;
+  --accent-cyan: #0b5fff;
+  --accent-coral: #4a5b72;
+  --accent-glow: rgba(11, 95, 255, 0.12);
+
+  /* Older single-word tokens */
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-muted: #f6f9fe;
+  --text: #071422;
+  --muted: #4a5b72;
+  --border: #e1e9f3;
+  --accent: #0b5fff;
+  --accent-dark: #063a8c;
+  --accent-soft: #eaf1fb;
+
+  /* "Swiss" token set */
+  --swiss-bg: #ffffff;
+  --swiss-surface: #ffffff;
+  --swiss-surface-muted: #f6f9fe;
+  --swiss-text: #071422;
+  --swiss-muted: #4a5b72;
+  --swiss-border: #e1e9f3;
+  --swiss-blue: #0b5fff;
+  --swiss-blue-hover: #063a8c;
+
+  /* ClearCounter (counterops.css) */
+  --counter-paper: #ffffff;
+  --counter-sheet: #ffffff;
+  --counter-ink: #071422;
+  --counter-muted: #4a5b72;
+  --counter-navy: #071422;
+  --counter-blue: #0b5fff;
+  --counter-rule: #e1e9f3;
+  --counter-amber: #8a4600;
+
+  /* Type */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+body,
+body.dark-studio,
+body.theme-editorial,
+body.home-page,
+body.counterops-page {
+  background: #ffffff;
+  color: #071422;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* styles.css has one dark-mode rule that checks data-theme on <body>, not <html>:
+   body:not(.home-page):not(.custom-work-page):not([data-theme="light"]).
+   Match its weight so ClearCounter stays white for dark-mode visitors. */
+html[data-theme="light"] body:not(.home-page):not(.custom-work-page) {
+  background: #ffffff;
+}
+
+h1, h2, h3, h4,
+.brand-name strong,
+body.home-page h1, body.home-page h2, body.home-page h3 {
+  font-family: "Inter Tight", "Inter", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Solid headline words instead of gradient text */
+h1 span,
+body.theme-editorial h1 span {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  -webkit-text-fill-color: currentColor;
+  color: inherit;
+}
+
+/* Header */
+.site-header,
+body.theme-editorial .site-header,
+.counterops-page .site-header {
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid #e1e9f3;
+}
+.nav-dropdown-item:hover,
+.language-switcher { background: #f6f9fe; }
+.language-option[aria-pressed="true"] { background: #071422; color: #ffffff; }
+
+/* Buttons: one solid blue, no gradients or glow.
+   .button had no base box in styles.css, so it rendered as tight inline text. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.2;
+}
+.button.secondary,
+.counterops-page .button.secondary {
+  background: #ffffff;
+  border-color: #c4d4e8;
+  color: #071422;
+}
+.button.secondary:hover { border-color: #071422; }
+.counterops-page .button.primary { background: #0b5fff; }
+.counterops-page .button.primary:hover { background: #063a8c; }
+.btn-primary,
+.button.primary {
+  background: #0b5fff;
+  color: #ffffff !important;
+  box-shadow: none;
+}
+.btn-primary:hover,
+.button.primary:hover { background: #063a8c; }
+.btn-ghost:hover { background: #f6f9fe; }
+.hero-eyebrow-pill { background: #f6f9fe; border-color: #c4d4e8; color: #33445a; }
+
+/* Cards on Downloads (were navy panels) */
+body.home-page .bento-card,
+body.home-page .bento-card-hero,
+body.home-page .bento-card-apps,
+body.home-page .bento-card-full {
+  background: #ffffff;
+  border-color: #c4d4e8;
+  color: #071422;
+  box-shadow: none;
+}
+body.home-page .bento-card:hover { border-color: #071422; box-shadow: none; }
+body.home-page .bento-app-row { background: #f6f9fe; border-color: #e1e9f3; }
+body.home-page .bento-app-row:hover { background: #eaf1fb; border-color: #c4d4e8; }
+.downloads-page .section-head p { color: #4a5b72; }
+
+/* Phone menu. styles.css hides .nav-links at 640px and below but had no
+   rule for the .is-open class script.js adds, so the menu never opened. */
+@media (max-width: 640px) {
+  .nav-links.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 8px 20px 18px;
+    background: #ffffff;
+    border-bottom: 1px solid #e1e9f3;
+    box-shadow: 0 12px 24px rgba(7, 20, 34, 0.08);
+  }
+  .nav-links.is-open > a,
+  .nav-links.is-open .nav-dropdown-item {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 1rem;
+    color: #071422;
+  }
+  .nav-links.is-open .language-switcher { align-self: flex-start; margin-top: 8px; }
+  .nav-links.is-open .nav-dropdown { display: block; }
+  .nav-links.is-open .nav-dropdown-toggle { display: none; }
+  .nav-links.is-open .nav-dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+}
+
+/* Footer: light, like the homepage */
+.site-footer,
+body.theme-editorial .site-footer {
+  background: #ffffff;
+  color: #4a5b72;
+  border-top: 1px solid #e1e9f3;
+}

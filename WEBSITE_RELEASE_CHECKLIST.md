@@ -2,6 +2,23 @@
 
 Use this checklist before deploying updates to `jbcdevelopment.dev`.
 
+## December 2026 Look on the styles.css Pages — December 10, 2026
+
+- Scope: new `look-2026.css`, loaded last on `downloads.html`, `custom-work.html`,
+  `clearcounter.html` and `clearwaive.html`. Those pages also get
+  `data-theme="light"` on `<html>` and the Inter / Inter Tight / JetBrains Mono font
+  link. Custom work's dark/light toggle is removed. Layout and copy unchanged.
+- Fixes found while checking: `.button` had no padding (cramped buttons on
+  ClearCounter and ClearWaive), and the phone menu never opened on these pages
+  (live too).
+- Rollback point: `2bc0740` on `main`.
+- Validation: 27/27 local URLs return 200. Checked at 1280 and 375 px with the
+  browser in dark mode: white pages, Inter Tight loaded, no horizontal overflow,
+  no console errors, phone menu opens, desktop dropdown readable.
+- Known issue, not fixed here: ClearWaive's section styles were removed from
+  `styles.css` earlier, so everything below its hero renders unstyled (also on
+  the live site).
+
 ## December 2026 Look on the Ship Log Homepage — December 10, 2026
 
 - Scope: restyle `home.css` (white hero instead of the navy gradient, ink
