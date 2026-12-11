@@ -162,9 +162,26 @@ body.home-page .bento-app-row { background: #f6f9fe; border-color: #e1e9f3; }
 body.home-page .bento-app-row:hover { background: #eaf1fb; border-color: #c4d4e8; }
 .downloads-page .section-head p { color: #4a5b72; }
 
-/* Phone menu. styles.css hides .nav-links at 640px and below but had no
-   rule for the .is-open class script.js adds, so the menu never opened. */
-@media (max-width: 640px) {
+/* Menu button. styles.css hides .nav-links at 640px and below but had no
+   rule for the .is-open class script.js adds, so the menu never opened.
+   The links wrap onto two or three lines below about 1000px (brand, the
+   products menu and six links), so the button takes over below 1024px. */
+@media (max-width: 1023px) {
+  .nav-links { display: none; }
+  .nav-toggle {
+    display: block;
+    padding: 6px;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  .nav-toggle-line {
+    display: block;
+    width: 22px;
+    height: 2px;
+    margin: 5px 0;
+    background: #071422;
+  }
   .nav-links.is-open {
     display: flex;
     flex-direction: column;
