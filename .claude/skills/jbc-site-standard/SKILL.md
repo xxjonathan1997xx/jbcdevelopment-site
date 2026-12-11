@@ -20,7 +20,7 @@ Standing rules for anything built on `jbcdevelopment.dev`. Written from decision
 
 ## Positioning
 
-**Brand-level: full-stack generalist** (iOS + Mac + AI/automation + small business support). This is the permanent umbrella positioning — don't narrow it at the brand level.
+**Brand-level: websites and web tools for small South Florida service businesses** (quote request to paid invoice), plus ClearCounter ERP and the projects Jonathan is actively working on. No iOS or Mac work: Jonathan stopped it (December 10, 2026). Don't offer iPhone, iPad or Mac apps anywhere on the site, and only feature active projects. Check `AI Agents\00 About Jonathan.md` in the Obsidian vault for the current project list before adding or featuring a product.
 
 **Page-level: niching is allowed.** An individual landing page can pitch a specific niche or audience if it converts better (e.g., "AI automation for local businesses"), as long as the brand/homepage stays broad. Decide niche-vs-broad per page based on that page's traffic source and intent — cold ads to a specific audience justify a niche page; general brand presence does not.
 
@@ -30,7 +30,7 @@ Standing rules for anything built on `jbcdevelopment.dev`. Written from decision
 
 Priority order for any claim of capability:
 1. Real client work / case studies, if they exist and can be shown (get explicit confirmation before publishing client details — anonymize if requested)
-2. Real trust signals already established (signed/notarized Mac builds, SHA-256 checksums, live App Store apps) — usable as proof-by-association for adjacent claims
+2. Real trust signals already established (shipped sites, SHA-256 checksums on downloads, working demos like ClearCounter ERP) — usable as proof-by-association for adjacent claims
 3. Process/methodology pitch ("how I work") — only when neither of the above exists for the claim being made
 
 **Never fabricate case studies or claim work that can't be shown.** This is not a "delete it as soon as real proof exists" scaffold — it's the standing rule. When a page currently uses tier 3 (process-only) because tier 1 doesn't exist yet, swap in tier 1 the moment it does. Don't leave stale process-only pitches once real stories are available.
@@ -80,7 +80,7 @@ Before any page is considered done:
 | Decision | Rule |
 |---|---|
 | Voice | Trustworthy-and-blunt, always |
-| Brand positioning | Full-stack generalist (fixed) |
+| Brand positioning | Service-business websites + active projects only; no iOS/Mac |
 | Page positioning | Can niche down if it serves that page's traffic |
 | Proof | Real proof > proof-by-association > process-only. Never fabricate. |
 | Design tokens | Reuse first. New tokens = deliberate, flagged decision. |
