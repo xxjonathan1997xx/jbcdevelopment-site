@@ -6,7 +6,7 @@
     <title>freeRP: Zero-Dependency Local ERP on Node.js and SQLite | JBC Development</title>
     <meta
       name="description"
-      content="freeRP v0.29.0 local preview is an open-source AGPL-3.0 ERP on Node.js 24.2+ and SQLite for parts distributors and service shops. Double-entry GL, warehouse bins, purchasing, manufacturing, tax, and optional local AI."
+      content="freeRP v0.30.0 local preview is an open-source AGPL-3.0 ERP on Node.js 24.2+ and SQLite for parts distributors and service shops. Double-entry GL, warehouse bins, purchasing, manufacturing, NACHA ACH, tax CSVs, and optional local AI."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://jbcdevelopment.dev/freerp.html" />
@@ -74,10 +74,10 @@
           Zero-dependency ERP for small parts distributors and service shops, published under GNU AGPL-3.0 by JBC Software Development LLC. One SQLite database pairs stock moves directly with double-entry journal entries on your own machine.
         </p>
         <div class="facts mono" aria-label="Release facts">
-          <span>v0.29.0 local preview</span><span>Zero npm dependencies</span><span>Node.js 24.2+ &amp; SQLite</span><span>GNU AGPL-3.0</span>
+          <span>v0.30.0 local preview</span><span>Zero npm dependencies</span><span>Node.js 24.2+ &amp; SQLite</span><span>GNU AGPL-3.0</span>
         </div>
         <div class="actions">
-          <a class="btn btn-solid" href="https://github.com/JBC-SOFTWARE-DEVELOPMENT/freeRP/releases/tag/v0.29.0">Download v0.29.0 ZIP</a>
+          <a class="btn btn-solid" href="https://github.com/JBC-SOFTWARE-DEVELOPMENT/freeRP/releases/tag/v0.30.0">Download v0.30.0 ZIP</a>
           <a class="btn btn-line" href="https://github.com/JBC-SOFTWARE-DEVELOPMENT/freeRP">View source on GitHub</a>
           <a
             class="btn btn-line"
@@ -87,13 +87,13 @@
         </div>
         <p class="note">
           <b>Local preview for test data.</b>
-          <span style="overflow-wrap:anywhere;word-break:break-all">freeRP-0.29.0.zip SHA-256: BA1747D73526AB6D86699421915186C6338EF8944C5EF35DA452B8990AAE77B4</span>
+          <span style="overflow-wrap:anywhere;word-break:break-all">freeRP-0.30.0.zip SHA-256: 12736CE9388B0B36500F86D5FC375413272D5C007867E7055EF92D18F266E4AC</span>
         </p>
       </header>
 
       <section class="block" id="screens" aria-labelledby="screens-title">
         <div class="wrap">
-          <h2 id="screens-title">Real screens from freeRP v0.29.0.</h2>
+          <h2 id="screens-title">Real screens from freeRP v0.30.0.</h2>
           <p class="body">Captured directly from the local app running Atlas Supply sample data.</p>
           <div class="two">
             <div>
@@ -135,24 +135,24 @@
 
       <section class="block" id="boundaries" aria-labelledby="boundaries-title">
         <div class="wrap">
-          <h2 id="boundaries-title">What v0.29.0 does, and what it doesn't yet.</h2>
+          <h2 id="boundaries-title">What v0.30.0 does, and what it doesn't yet.</h2>
           <p class="body">Published openly for testing and feedback before any 1.0 production claim.</p>
           <div class="lists">
             <div>
               <h3>DOES</h3>
               <ul>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Starts locally on 127.0.0.1 with node server.mjs and zero npm packages</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Passes 198/198 automated tests plus 6/6 GitHub Actions jobs across Windows and Ubuntu</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Verifies a 30-day simulated month close and clean ZIP restore to zero balance difference</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Keeps unlimited users, role approvals, backups, and exports under your control</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Runs locally or across devices via Tailscale, Caddy, or direct TLS + SQLite WAL</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Passes 204/204 automated tests including WAL concurrency, TLS proxy, and NACHA rails</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Exports NACHA .ach payment files, IRS IRIS 1099-NEC CSVs, and sales-tax filing CSVs</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Creates optional BYO Stripe Checkout / Square Payment Links with local rails-keys.json</span></li>
               </ul>
             </div>
             <div>
               <h3>DOESN'T, YET</h3>
               <ul>
                 <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Have independent CPA or bookkeeper sign-off on the sample books</span></li>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Process live credit cards, ACH bank transfers, or electronic tax filings</span></li>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Support remote multi-machine TLS hosting or non-USD base ledgers</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Transmit ACH batches or IRS e-filings directly over bank or IRS transmitter APIs</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Support non-USD base ledgers or automated card settlement reconciliation</span></li>
                 <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Have a 30-day parallel month on live shop books or physical barcode scanner sign-off</span></li>
               </ul>
             </div>

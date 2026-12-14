@@ -6,7 +6,7 @@
     <title>JBC Development | Software from a one-person shop in Miami</title>
     <meta
       name="description"
-      content="Explore freeRP v0.29.0 (local open-source ERP on Node.js and SQLite) and the Miami Marine Stadium AutoX test release, built by Jonathan Brito in Miami."
+      content="Explore freeRP v0.30.0 (local open-source ERP on Node.js and SQLite) and the Miami Marine Stadium AutoX test release, built by Jonathan Brito in Miami."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://jbcdevelopment.dev/" />
@@ -83,7 +83,7 @@
             <figure class="hero-demo">
               <div class="shot"><img src="/assets/freerp-inventory.png" width="1280" height="720" alt="freeRP inventory screen showing stock values, reorder alerts, and SKU statuses on Atlas Supply sample data" /></div>
               <div class="shot phone"><img src="/assets/freerp-mobile.png" width="390" height="844" alt="freeRP inventory screen on a 390px phone viewport" /></div>
-              <figcaption>freeRP v0.29.0 · Sample data · Local preview</figcaption>
+              <figcaption>freeRP v0.30.0 · Sample data · Local preview</figcaption>
             </figure>
             <a class="hero-track" href="/downloads.html#miami-marine-autox">
               <img src="/assets/miami-autox-r34-preview.jpg" width="1280" height="720" alt="A silver and blue Nissan Skyline GT-R R34-style car at the Miami Marine Stadium AutoX start line" />
@@ -103,7 +103,7 @@
               <li><a class="row" href="/freerp.html">
                 <time class="mono" datetime="2026-12">Dec 2026</time>
                 <strong>freeRP</strong>
-                <span class="status mono s-beta">v0.29.0 local preview</span>
+                <span class="status mono s-beta">v0.30.0 local preview</span>
                 <span class="what">Local open-source ERP on Node.js and SQLite</span>
               </a></li>
               <li><a class="row" href="/downloads.html#miami-marine-autox">
@@ -123,13 +123,13 @@
           <p class="body">
             Built for small parts distributors and service shops under GNU AGPL-3.0: double-entry accounting, inventory costing, manufacturing, sales tax returns, and optional local AI in one local server.
           </p>
-          <div class="facts mono"><span>v0.29.0 local preview</span><span>Zero npm install</span><span>GNU AGPL-3.0</span></div>
+          <div class="facts mono"><span>v0.30.0 local preview</span><span>Zero npm install</span><span>GNU AGPL-3.0</span></div>
           <div class="lists">
             <div>
               <h3>DOES</h3>
               <ul>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Runs locally on Node.js 24.2+ and SQLite with balanced double-entry journals</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Covers inventory bins, POs, 3-way match, BOMs/MRP, AP/AR, tax returns, and 1099-NEC</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Runs locally or across office devices via TLS/reverse-proxy + SQLite WAL</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Exports NACHA .ach batches, IRS IRIS 1099-NEC CSVs, and BYO Stripe/Square links</span></li>
                 <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Connects local Ollama/LM Studio or BYOK cloud AI with keys stored outside SQLite</span></li>
               </ul>
             </div>
@@ -137,8 +137,8 @@
               <h3>DOESN'T, YET</h3>
               <ul>
                 <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Have independent bookkeeper sign-off or a 30-day parallel month on live books</span></li>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Transmit live ACH payments, card charges, or IRS tax filings</span></li>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Run multi-machine TLS hosting (loopback 127.0.0.1 test preview only)</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Transmit ACH or IRS e-filings directly over bank/IRS APIs (exports files for upload)</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Support non-USD base ledgers or physical barcode scanner sign-off</span></li>
               </ul>
             </div>
           </div>
