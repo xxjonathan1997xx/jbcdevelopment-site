@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>freeRP: Zero-Dependency Local ERP on Node.js and SQLite | JBC Development</title>
+    <meta
+      name="description"
+      content="freeRP v0.29.0 local preview is an open-source AGPL-3.0 ERP on Node.js 24.2+ and SQLite for parts distributors and service shops. Double-entry GL, warehouse bins, purchasing, manufacturing, tax, and optional local AI."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://jbcdevelopment.dev/freerp.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jbcdevelopment.dev/freerp.html" />
+    <meta property="og:title" content="freeRP: Zero-Dependency Local ERP on Node.js and SQLite" />
+    <meta
+      property="og:description"
+      content="Open-source AGPL-3.0 local ERP on Node.js and SQLite for small parts distributors and service shops. No npm install, no build step, and no per-seat licenses."
+    />
+    <meta property="og:image" content="https://jbcdevelopment.dev/assets/freerp-inventory.png" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://jbcdevelopment.dev/assets/freerp-inventory.png" />
+    <meta name="theme-color" content="#0b5fff" />
+    <link rel="alternate" hreflang="en" href="https://jbcdevelopment.dev/freerp.html" />
+    <link rel="alternate" hreflang="es" href="https://jbcdevelopment.dev/freerp.html" />
+    <link rel="alternate" hreflang="x-default" href="https://jbcdevelopment.dev/freerp.html" />
+
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/home.css?v=20261210f" />
+    <script src="/script.js?v=20261210h" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-does" viewBox="0 0 18 18"><circle cx="9" cy="9" r="8" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M5.2 9.3l2.5 2.4 5-5.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+      <symbol id="i-doesnt" viewBox="0 0 18 18"><circle cx="9" cy="9" r="8" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M5.5 9h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+    </svg>
+
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="/">
+          <img src="/assets/jbc-brand-mark.svg" alt="" width="30" height="30" />
+          <span>JBC Development<small>Software Development LLC · Miami</small></span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="/#products">Products</a>
+          <a href="/freerp.html" aria-current="page">freeRP</a>
+          <a href="/custom-work.html">Custom work</a>
+          <a href="/dispatch.html">Dispatch</a>
+          <a href="/downloads.html">Downloads</a>
+          <a href="/support.html">Support</a>
+        </nav>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-language-option="en" aria-pressed="true">EN</button>
+          <button type="button" data-language-option="es" aria-pressed="false">ES</button>
+        </div>
+        <a class="btn btn-solid" href="mailto:jbcsdevs@gmail.com">Email me</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="page-head wrap">
+        <h1>freeRP. <span>Local open-source ERP on Node.js and SQLite.</span></h1>
+        <p class="lede">
+          Zero-dependency ERP for small parts distributors and service shops, published under GNU AGPL-3.0 by JBC Software Development LLC. One SQLite database pairs stock moves directly with double-entry journal entries on your own machine.
+        </p>
+        <div class="facts mono" aria-label="Release facts">
+          <span>v0.29.0 local preview</span><span>Zero npm dependencies</span><span>Node.js 24.2+ &amp; SQLite</span><span>GNU AGPL-3.0</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-solid" href="https://github.com/JBC-SOFTWARE-DEVELOPMENT/freeRP/releases/tag/v0.29.0">Download v0.29.0 ZIP</a>
+          <a class="btn btn-line" href="https://github.com/JBC-SOFTWARE-DEVELOPMENT/freeRP">View source on GitHub</a>
+          <a
+            class="btn btn-line"
+            href="mailto:support@jbcdevelopment.dev?subject=freeRP%201.0%20pilot%20or%20bookkeeper%20review&amp;body=Role%20(Shop%20owner%20%2F%20Bookkeeper)%3A%0ABusiness%20type%3A%0ACurrent%20software%3A%0ANotes%3A"
+            >Join the 1.0 pilot</a
+          >
+        </div>
+        <p class="note">
+          <b>Local preview for test data.</b>
+          <span style="overflow-wrap:anywhere;word-break:break-all">freeRP-0.29.0.zip SHA-256: BA1747D73526AB6D86699421915186C6338EF8944C5EF35DA452B8990AAE77B4</span>
+        </p>
+      </header>
+
+      <section class="block" id="screens" aria-labelledby="screens-title">
+        <div class="wrap">
+          <h2 id="screens-title">Real screens from freeRP v0.29.0.</h2>
+          <p class="body">Captured directly from the local app running Atlas Supply sample data.</p>
+          <div class="two">
+            <div>
+              <h3>Inventory &amp; reorder workbench</h3>
+              <div class="shot"><img src="/assets/freerp-inventory.png" width="1280" height="720" loading="lazy" alt="freeRP inventory screen showing stock values, reorder alerts, and SKU statuses on Atlas Supply sample data" /></div>
+              <p>Stock value, low-stock reorder badges, CSV/Excel import, and live SKU search.</p>
+            </div>
+            <div>
+              <h3>Financial statements &amp; P&amp;L</h3>
+              <div class="shot"><img src="/assets/freerp-statements.png" width="1280" height="720" loading="lazy" alt="freeRP Statements view showing Revenue, Expenses, Net Income, and Closing Cash with P&amp;L lines" /></div>
+              <p>Profit and loss, Trial Balance, Balance Sheet, direct Cash Flow, and drill-down ledger entries.</p>
+            </div>
+            <div>
+              <h3>BYO AI assistant workspace</h3>
+              <div class="shot"><img src="/assets/freerp-assistant.png" width="1280" height="720" loading="lazy" alt="freeRP AI Assistant view with 1-click Local Ollama, LM Studio, OpenAI, Claude, and Gemini presets" /></div>
+              <p>One-click Ollama/LM Studio setup or BYOK cloud endpoints with local-only ai-keys.json.</p>
+            </div>
+            <div>
+              <h3>Mobile layout (390px)</h3>
+              <div class="shot" style="max-width: 260px"><img src="/assets/freerp-mobile.png" width="390" height="844" loading="lazy" alt="freeRP inventory screen on a 390px phone viewport" /></div>
+              <p>Responsive drawer navigation and KPIs scaled to phone width without horizontal overflow.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="workflows" aria-labelledby="workflows-title">
+        <div class="wrap">
+          <h2 id="workflows-title">What is included in schema 29.</h2>
+          <p class="body">Every module stays optional in Company setup so a shop turns on only what it uses.</p>
+          <dl class="feature-rows" style="margin-top: 28px">
+            <div><dt>Supply chain &amp; warehouse</dt><dd>Multi-bin locations and zones, quarantine holds, blind cycle counts, serial and lot traceability, FIFO, moving weighted average and standard costing, RFQs, blanket POs, and 3-way bill matching.</dd></div>
+            <div><dt>Sales, service &amp; manufacturing</dt><dd>CRM opportunities converted to Sales quotes, volume price lists, customer credit holds, split shipments, RMAs, multi-level BOMs, capacity-constrained MRP, shop work orders, QC lots/NCRs, and T&amp;M or fixed-price job costing.</dd></div>
+            <div><dt>Accounting, tax &amp; payroll</dt><dd>Trial Balance, P&amp;L, Balance Sheet, direct Cash Flow, bank reconciliation, fixed assets, 13-week treasury cash forecast, multi-currency consolidation, sales tax returns, 1099-NEC vendor tracking (last-4 TIN only), and practice 2026 IRS Pub. 15-T payroll.</dd></div>
+            <div><dt>Optional BYO AI assistant</dt><dd>One-click setup for local Ollama or LM Studio with zero API key, or bring your own OpenAI, Claude, or Gemini key saved strictly outside SQLite in local ai-keys.json. The preview excludes People, users, team logs, TINs, and credentials.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="block" id="boundaries" aria-labelledby="boundaries-title">
+        <div class="wrap">
+          <h2 id="boundaries-title">What v0.29.0 does, and what it doesn't yet.</h2>
+          <p class="body">Published openly for testing and feedback before any 1.0 production claim.</p>
+          <div class="lists">
+            <div>
+              <h3>DOES</h3>
+              <ul>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Starts locally on 127.0.0.1 with node server.mjs and zero npm packages</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Passes 198/198 automated tests plus 6/6 GitHub Actions jobs across Windows and Ubuntu</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Verifies a 30-day simulated month close and clean ZIP restore to zero balance difference</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Keeps unlimited users, role approvals, backups, and exports under your control</span></li>
+              </ul>
+            </div>
+            <div>
+              <h3>DOESN'T, YET</h3>
+              <ul>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Have independent CPA or bookkeeper sign-off on the sample books</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Process live credit cards, ACH bank transfers, or electronic tax filings</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Support remote multi-machine TLS hosting or non-USD base ledgers</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Have a 30-day parallel month on live shop books or physical barcode scanner sign-off</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="pilot" aria-labelledby="pilot-title">
+        <div class="wrap">
+          <h2 id="pilot-title">Help test the 1.0 release.</h2>
+          <p class="body">
+            We are looking for an independent bookkeeper to review the 30-day sample financial pack and a small parts or service shop willing to run a 30-day parallel month alongside existing software.
+          </p>
+          <div class="actions">
+            <a
+              class="btn btn-solid"
+              href="mailto:support@jbcdevelopment.dev?subject=freeRP%201.0%20pilot%20or%20bookkeeper%20review&amp;body=Role%20(Shop%20owner%20%2F%20Bookkeeper)%3A%0ABusiness%20type%3A%0ACurrent%20software%3A%0ANotes%3A"
+              >Volunteer for a 1.0 check</a
+            >
+            <a class="btn btn-line" href="https://jbc-software-development.github.io/freeRP/">Read docs &amp; roadmap</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 JBC Software Development LLC · Miami, Florida</span>
+        <nav aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/freerp.html">freeRP</a>
+          <a href="/custom-work.html">Custom work</a>
+          <a href="/dispatch.html">Dispatch</a>
+          <a href="/downloads.html">Downloads</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/support.html">Support</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

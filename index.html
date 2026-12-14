@@ -6,7 +6,7 @@
     <title>JBC Development | Software from a one-person shop in Miami</title>
     <meta
       name="description"
-      content="Explore the ClearCounter ERP pilot and the Miami Marine Stadium AutoX test release, built by Jonathan Brito in Miami."
+      content="Explore freeRP v0.29.0 (local open-source ERP on Node.js and SQLite) and the Miami Marine Stadium AutoX test release, built by Jonathan Brito in Miami."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://jbcdevelopment.dev/" />
@@ -15,7 +15,7 @@
     <meta property="og:title" content="JBC Development | Software from a one-person shop in Miami" />
     <meta
       property="og:description"
-      content="ClearCounter ERP and Miami Marine Stadium AutoX by Jonathan Brito in Miami."
+      content="freeRP local ERP and Miami Marine Stadium AutoX by Jonathan Brito in Miami."
     />
     <meta property="og:image" content="https://jbcdevelopment.dev/assets/miami-autox-r34-preview.jpg" />
     <meta property="og:image:width" content="1280" />
@@ -51,6 +51,7 @@
         </a>
         <nav class="nav" aria-label="Primary">
           <a href="#products">Products</a>
+          <a href="/freerp.html">freeRP</a>
           <a href="/custom-work.html">Custom work</a>
           <a href="/dispatch.html">Dispatch</a>
           <a href="/downloads.html">Downloads</a>
@@ -68,9 +69,9 @@
       <section class="hero">
         <div class="wrap">
           <div>
-            <h1>Parts-counter software. A Miami autocross.</h1>
+            <h1>Local open-source ERP. A Miami autocross.</h1>
             <p class="lede">
-              I'm Jonathan Brito. I build custom software in Miami. Explore a bilingual parts-counter pilot and a free autocross game set on Virginia Key.
+              I'm Jonathan Brito. I build custom software in Miami. Explore freeRP (a zero-dependency local ERP on Node.js and SQLite) and a free autocross game set on Virginia Key.
             </p>
             <div class="actions">
               <a class="btn btn-solid" href="/custom-work.html">Hire me for a project</a>
@@ -80,9 +81,9 @@
 
           <div class="hero-visuals">
             <figure class="hero-demo">
-              <div class="shot"><img src="/assets/clearcounter-counter.png" width="1280" height="720" alt="ClearCounter ERP parts-counter demo with fictional inventory and a sample receipt" /></div>
-              <div class="shot phone"><img src="/assets/clearcounter-owner-mobile.png" width="390" height="844" alt="ClearCounter ERP mobile owner demo with sample sales and approvals" /></div>
-              <figcaption>Demonstration prototype · Sample data · Accounting is a future phase</figcaption>
+              <div class="shot"><img src="/assets/freerp-inventory.png" width="1280" height="720" alt="freeRP inventory screen showing stock values, reorder alerts, and SKU statuses on Atlas Supply sample data" /></div>
+              <div class="shot phone"><img src="/assets/freerp-mobile.png" width="390" height="844" alt="freeRP inventory screen on a 390px phone viewport" /></div>
+              <figcaption>freeRP v0.29.0 · Sample data · Local preview</figcaption>
             </figure>
             <a class="hero-track" href="/downloads.html#miami-marine-autox">
               <img src="/assets/miami-autox-r34-preview.jpg" width="1280" height="720" alt="A silver and blue Nissan Skyline GT-R R34-style car at the Miami Marine Stadium AutoX start line" />
@@ -99,52 +100,51 @@
               <h2>What's live</h2>
             </div>
             <ol style="list-style: none; margin: 0; padding: 0">
+              <li><a class="row" href="/freerp.html">
+                <time class="mono" datetime="2026-12">Dec 2026</time>
+                <strong>freeRP</strong>
+                <span class="status mono s-beta">v0.29.0 local preview</span>
+                <span class="what">Local open-source ERP on Node.js and SQLite</span>
+              </a></li>
               <li><a class="row" href="/downloads.html#miami-marine-autox">
                 <time class="mono" datetime="2026-12">Dec 2026</time>
                 <strong>Miami Marine Stadium AutoX</strong>
                 <span class="status mono s-shipped">v0.2 test release</span>
                 <span class="what">Free standalone Windows game</span>
               </a></li>
-              <li><a class="row" href="/clearcounter.html">
-                <time class="mono" datetime="2026-08">Aug 2026</time>
-                <strong>ClearCounter ERP</strong>
-                <span class="status mono s-pilot">Active pilot</span>
-                <span class="what">Parts counter, inventory and owner view</span>
-              </a></li>
             </ol>
           </div>
         </div>
       </section>
 
-      <section class="product" aria-labelledby="co">
+      <section class="product" aria-labelledby="frp">
         <div class="wrap animate-on-scroll">
-          <h2 id="co">ClearCounter ERP runs a parts counter, in English and Spanish.</h2>
+          <h2 id="frp">freeRP is a local, zero-dependency ERP on Node.js and SQLite.</h2>
           <p class="body">
-            Built for independent parts distributors: search by part number or barcode, sell from one screen,
-            work the exceptions queue, and give the owner a private view of sales and approvals on any phone.
+            Built for small parts distributors and service shops under GNU AGPL-3.0: double-entry accounting, inventory costing, manufacturing, sales tax returns, and optional local AI in one local server.
           </p>
-          <div class="facts mono"><span>Active pilot</span><span>Bilingual EN/ES</span><span>Desktop and phone</span></div>
+          <div class="facts mono"><span>v0.29.0 local preview</span><span>Zero npm install</span><span>GNU AGPL-3.0</span></div>
           <div class="lists">
             <div>
               <h3>DOES</h3>
               <ul>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Finds parts by SKU, barcode, manufacturer number or cross-reference</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Puts stock, bin, price, core and cart in one split view</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Queues receiving discrepancies, low stock and transfers by priority</span></li>
-                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Gives the owner a private view on desktop or phone</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Runs locally on Node.js 24.2+ and SQLite with balanced double-entry journals</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Covers inventory bins, POs, 3-way match, BOMs/MRP, AP/AR, tax returns, and 1099-NEC</span></li>
+                <li><svg class="mark mark-does" aria-hidden="true"><use href="#i-does" /></svg><span>Connects local Ollama/LM Studio or BYOK cloud AI with keys stored outside SQLite</span></li>
               </ul>
             </div>
             <div>
               <h3>DOESN'T, YET</h3>
               <ul>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Run production accounting</span></li>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Process payments</span></li>
-                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Run on live data: the pilot uses realistic sample data until migration is signed off</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Have independent bookkeeper sign-off or a 30-day parallel month on live books</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Transmit live ACH payments, card charges, or IRS tax filings</span></li>
+                <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Run multi-machine TLS hosting (loopback 127.0.0.1 test preview only)</span></li>
               </ul>
             </div>
           </div>
           <div class="actions">
-            <a class="btn btn-solid" href="/clearcounter.html">See how ClearCounter ERP works</a>
+            <a class="btn btn-solid" href="/freerp.html">See freeRP details</a>
+            <a class="btn btn-line" href="https://github.com/JBC-SOFTWARE-DEVELOPMENT/freeRP">GitHub repository</a>
           </div>
         </div>
       </section>
@@ -173,7 +173,7 @@
           </div>
           <dl>
             <div><dt>Service-business websites</dt><dd>Quote request to paid invoice, for owner-operated shops in South Florida. About one week per build.</dd></div>
-            <div><dt>Counter and inventory</dt><dd>Parts sales, stock and an owner view, like ClearCounter ERP.</dd></div>
+            <div><dt>Counter and inventory</dt><dd>Parts sales, stock, accounting, and tax workflows, like freeRP.</dd></div>
             <div><dt>Business web tools</dt><dd>Focused web apps, dashboards and API integrations for small-business workflows.</dd></div>
             <div><dt>Who you talk to</dt><dd>Me, Jonathan. No account managers.</dd></div>
           </dl>
@@ -185,6 +185,7 @@
       <div class="wrap">
         <span>© 2026 JBC Software Development LLC · Miami, Florida</span>
         <nav aria-label="Footer">
+          <a href="/freerp.html">freeRP</a>
           <a href="/custom-work.html">Custom work</a>
           <a href="/dispatch.html">Dispatch</a>
           <a href="/downloads.html">Downloads</a>
