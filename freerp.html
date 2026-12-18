@@ -3,20 +3,20 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>freeRP: Zero-Dependency Local ERP on Node.js and SQLite | JBC Development</title>
+    <title>freeRP — Free Open-Source ERP for Parts Distributors &amp; Service Shops (Node.js + SQLite)</title>
     <meta
       name="description"
-      content="freeRP v0.31.0 local preview is an open-source AGPL-3.0 ERP on Node.js 24.2+ and SQLite for parts distributors and service shops. Double-entry GL, warehouse bins, purchasing, manufacturing, unified MRP, read-only email cross-reference, NACHA ACH, tax CSVs, and optional local AI."
+      content="freeRP is a free, self-hosted, open-source ERP alternative to QuickBooks and NetSuite for parts distributors, machine shops and service shops. Open-source inventory and accounting software with double-entry accounting, unified MRP, BOMs and SQLite, on Node.js 24.2+ under AGPL-3.0. No npm install, no per-seat licenses."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://jbcdevelopment.dev/freerp.html" />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jbcdevelopment.dev/freerp.html" />
-    <meta property="og:title" content="freeRP: Zero-Dependency Local ERP on Node.js and SQLite" />
+    <meta property="og:title" content="freeRP — Free Open-Source ERP for Parts Distributors &amp; Service Shops" />
     <meta
       property="og:description"
-      content="Open-source AGPL-3.0 local ERP on Node.js and SQLite for small parts distributors and service shops. No npm install, no build step, and no per-seat licenses."
+      content="A free, self-hosted, open-source ERP alternative to QuickBooks and NetSuite. Open-source inventory and accounting software with double-entry accounting, unified MRP and SQLite, on Node.js under AGPL-3.0. No npm install, no per-seat licenses."
     />
     <meta property="og:image" content="https://jbcdevelopment.dev/assets/freerp-inventory.png" />
     <meta property="og:image:width" content="1280" />
@@ -37,6 +37,47 @@
     />
     <link rel="stylesheet" href="/home.css?v=20261210f" />
     <script src="/script.js?v=20261210h" defer></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is freeRP a free alternative to QuickBooks with inventory?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. freeRP is free, open-source software (GNU AGPL-3.0) with no per-seat licenses, and it pairs inventory and purchasing with a double-entry general ledger. It tracks stock by bin and lot, costs inventory with FIFO, moving weighted average and standard costing, and posts every stock move against journal entries, so it covers the inventory and accounting work a QuickBooks Desktop or QuickBooks Online user outgrows. It is published as a pre-1.0 local preview, so test it on sample data before running live books."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I self-host an ERP on my own computer with SQLite?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. freeRP runs locally on your own computer on Node.js 24.2+ and a single SQLite database, with zero npm dependencies and no build step. You can keep it on one machine or share it across office devices over Tailscale, Caddy, or direct TLS with SQLite WAL. Your data stays in a file you control, and backups are a copy of that file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does freeRP include MRP, BOMs and double-entry accounting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. freeRP includes multi-level BOMs, capacity-constrained MRP and a Unified MRP action board that nets demand across work orders, open quotes, purchase orders and safety stock. It also has a full double-entry general ledger with Trial Balance, P&L, Balance Sheet, direct Cash Flow, bank reconciliation, fixed assets and a 13-week treasury cash forecast, so manufacturing planning and accounting live in one system."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is freeRP a NetSuite alternative for a small distributor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "freeRP targets the small parts distributor and service shop that finds NetSuite too costly and too heavy. It covers sales quotes, volume price lists, purchasing, RFQs, 3-way bill matching, multi-bin warehouses, manufacturing and job costing, with no per-seat subscription. It is a pre-1.0 local preview, so it is not a drop-in NetSuite replacement yet: independent bookkeeper sign-off and a 30-day parallel month are still open before any 1.0 production claim."
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -69,6 +110,15 @@
     </header>
 
     <main id="main">
+      <section class="block" id="intro" aria-labelledby="intro-title" style="border-top: 0">
+        <div class="wrap">
+          <h2 id="intro-title">A free, self-hosted, open-source ERP alternative to QuickBooks and NetSuite.</h2>
+          <p class="body">
+            freeRP is open-source inventory and accounting software for parts distributors, machine shops and service shops that have outgrown QuickBooks Desktop or QuickBooks Online but do not want NetSuite pricing. It is a local-first ERP you self-host with SQLite on your own machine, with double-entry accounting, unified MRP and multi-level BOMs built in.
+          </p>
+        </div>
+      </section>
+
       <header class="page-head wrap">
         <h1>freeRP. <span>Local open-source ERP on Node.js and SQLite.</span></h1>
         <p class="lede">
@@ -176,6 +226,30 @@
                 <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Support non-USD base ledgers or automated card settlement reconciliation</span></li>
                 <li><svg class="mark mark-doesnt" aria-hidden="true"><use href="#i-doesnt" /></svg><span>Have a 30-day parallel month on live shop books or physical barcode scanner sign-off</span></li>
               </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="faq" aria-labelledby="faq-title">
+        <div class="wrap">
+          <h2 id="faq-title">Questions about freeRP as an ERP alternative.</h2>
+          <div class="two">
+            <div>
+              <h3>Is freeRP a free alternative to QuickBooks with inventory?</h3>
+              <p>Yes. freeRP is free, open-source software (GNU AGPL-3.0) with no per-seat licenses, and it pairs inventory and purchasing with a double-entry general ledger. It tracks stock by bin and lot, costs inventory with FIFO, moving weighted average and standard costing, and posts every stock move against journal entries, so it covers the inventory and accounting work a QuickBooks Desktop or QuickBooks Online user outgrows. It is a pre-1.0 local preview, so test it on sample data before running live books.</p>
+            </div>
+            <div>
+              <h3>Can I self-host an ERP on my own computer with SQLite?</h3>
+              <p>Yes. freeRP runs locally on your own computer on Node.js 24.2+ and a single SQLite database, with zero npm dependencies and no build step. Keep it on one machine or share it across office devices over Tailscale, Caddy, or direct TLS with SQLite WAL. Your data stays in a file you control, and a backup is a copy of that file.</p>
+            </div>
+            <div>
+              <h3>Does freeRP include MRP, BOMs and double-entry accounting?</h3>
+              <p>Yes. freeRP includes multi-level BOMs, capacity-constrained MRP and a Unified MRP action board that nets demand across work orders, open quotes, purchase orders and safety stock. It also has a full double-entry general ledger with Trial Balance, P&amp;L, Balance Sheet, direct Cash Flow, bank reconciliation, fixed assets and a 13-week treasury cash forecast, so manufacturing planning and accounting live in one system.</p>
+            </div>
+            <div>
+              <h3>Is freeRP a NetSuite alternative for a small distributor?</h3>
+              <p>freeRP targets the small parts distributor and service shop that finds NetSuite too costly and too heavy. It covers sales quotes, volume price lists, purchasing, RFQs, 3-way bill matching, multi-bin warehouses, manufacturing and job costing, with no per-seat subscription. It is a pre-1.0 local preview, so it is not a drop-in NetSuite replacement yet: independent bookkeeper sign-off and a 30-day parallel month are still open before any 1.0 production claim.</p>
             </div>
           </div>
         </div>
